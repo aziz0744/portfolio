@@ -1,0 +1,1241 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Abdul Aziz — Portfolio</title>
+<meta name="description" content="Portfolio of Abdul Aziz — New Delhi, Gurgaon, Noida (hybrid / remote / office): Power BI, Tableau, Excel, SQL and Python dashboards and reporting. 10+ dashboards maintained, immediately available.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#edf1f4; --surface:#ffffff; --surface2:#e6edf1; --ink:#0c2233; --muted:#4f6b7a;
+  --line:#d3dee5; --teal:#07847d; --teal-dark:#06665f; --teal-soft:#dcf2ef;
+  --navy:#0a2e44; --navy-ink:#eaf4f6; --amber:#e9a13b; --amber-soft:#fdf0da;
+  --coral:#dd5b43; --shadow:0 20px 50px rgba(10,46,68,.13); --radius:20px;
+}
+@media (prefers-color-scheme: dark){
+  :root{--bg:#08161f;--surface:#0f2534;--surface2:#16303f;--ink:#edf5f7;--muted:#a7bfca;--line:#234050;--teal:#2fc4ba;--teal-dark:#2fc4ba;--teal-soft:#123b3d;--navy:#0f2534;--amber:#f2b95c;--amber-soft:#3a2c14;--shadow:0 20px 50px rgba(0,0,0,.4)}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Manrope,system-ui,sans-serif;line-height:1.55;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:var(--teal)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:Sora,Manrope,sans-serif;line-height:1.12;margin:0}
+p{margin:0}
+button{font:inherit;cursor:pointer;min-height:40px}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.mono{font-family:"JetBrains Mono",monospace}
+
+/* ---------- nav ---------- */
+nav{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 20px;max-width:1140px;margin:0 auto}
+.brand{font-family:Sora,sans-serif;font-weight:800;display:flex;align-items:center;gap:10px;white-space:nowrap}
+.avatar{width:36px;height:36px;border-radius:11px;background:var(--navy);color:var(--navy-ink);display:grid;place-items:center;font-size:.82rem}
+@media(prefers-color-scheme:dark){.avatar{background:var(--teal);color:#06231f}}
+.brand small{display:block;font-family:Manrope,sans-serif;font-weight:700;font-size:.72rem;color:var(--teal)}
+.nav-links{display:flex;gap:7px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.nav-links a{color:var(--ink);background:var(--surface);border:1px solid var(--line);text-decoration:none;font-weight:800;font-size:.88rem;padding:9px 14px;border-radius:999px;min-height:42px;display:inline-flex;align-items:center;white-space:nowrap;transition:background .15s ease,color .15s ease,border-color .15s ease}
+.nav-links a:hover{border-color:var(--teal);color:var(--teal-dark)}
+.nav-links a.active{background:var(--teal);border-color:var(--teal);color:#fff}
+@media(prefers-color-scheme:dark){.nav-links a.active{color:#06231f}}
+.nav-links a.nav-cta{background:var(--navy);border-color:var(--navy);color:var(--navy-ink)}
+@media(prefers-color-scheme:dark){.nav-links a.nav-cta{background:var(--amber);border-color:var(--amber);color:#3a2705}}
+.nav-links a.nav-cta.active{background:var(--teal);border-color:var(--teal);color:#fff}
+@media(prefers-color-scheme:dark){.nav-links a.nav-cta.active{color:#06231f}}
+@media(max-width:860px){.nav-in{padding:10px 14px;flex-wrap:wrap;row-gap:10px}.nav-links{width:100%;justify-content:flex-start}}
+@media(max-width:700px){.nav-in{padding:10px 12px}.nav-links{gap:6px}.nav-links a{padding:8px 12px;font-size:.84rem;min-height:40px}}
+section[id]{scroll-margin-top:84px}
+@media(max-width:860px){section[id]{scroll-margin-top:158px}}
+@media(max-width:430px){section[id]{scroll-margin-top:202px}}
+
+/* ---------- hero ---------- */
+.hero-band{background-image:radial-gradient(color-mix(in srgb,var(--teal) 16%,transparent) 1.3px,transparent 1.4px);background-size:22px 22px;background-position:0 0;border-bottom:1px solid var(--line)}
+.hero{padding:52px 20px 44px;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+@media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:34px;gap:30px}}
+.badge{display:inline-flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);color:var(--ink);font-weight:800;font-size:.84rem;padding:8px 14px;border-radius:999px}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px color-mix(in srgb,var(--teal) 22%,transparent);flex:none}
+.hero h1{font-size:clamp(2.6rem,6vw,4.2rem);font-weight:800;letter-spacing:-.025em;margin:18px 0 8px}
+.hero .value{font-family:Sora,sans-serif;font-size:clamp(1.3rem,3vw,1.75rem);font-weight:700;line-height:1.25;max-width:30rem}
+.hero .value em{font-style:normal;color:var(--teal)}
+.hero .lede{color:var(--muted);font-size:1.04rem;max-width:34rem;margin-top:14px}
+.quickfacts{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:24px;max-width:34rem}
+.quickfacts div{background:var(--surface);padding:12px 16px}
+.quickfacts div.wide{grid-column:1/-1}
+.quickfacts dt{font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.quickfacts dd{margin:2px 0 0;font-weight:800;font-size:.95rem}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:800;padding:13px 20px;border-radius:14px;border:1px solid transparent;min-height:50px}
+.btn-primary{background:var(--navy);color:var(--navy-ink)}
+@media(prefers-color-scheme:dark){.btn-primary{background:var(--teal);color:#06231f}}
+.btn-teal{background:var(--teal);color:#fff}
+@media(prefers-color-scheme:dark){.btn-teal{color:#06231f}}
+.btn-ghost{background:var(--surface);color:var(--ink);border-color:var(--line)}
+.impact{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px;max-width:34rem}
+.impact div{border-top:3px solid var(--amber);padding-top:10px}
+.impact b{font-family:Sora,sans-serif;font-size:1.55rem;display:block;line-height:1.1}
+.impact span{color:var(--muted);font-size:.83rem;font-weight:700}
+@media(max-width:520px){.impact{gap:8px}.impact b{font-size:1.25rem}.quickfacts{grid-template-columns:1fr 1fr}}
+
+/* ---------- dashboard chart ---------- */
+.dash{background:linear-gradient(160deg,var(--surface) 55%,var(--teal-soft) 150%);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px}
+.dash-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.dash-head h2{font-size:1.05rem}
+.dash-head p{color:var(--muted);font-size:.83rem;margin-top:3px}
+.seg{display:flex;background:var(--surface2);border-radius:12px;padding:4px;gap:4px}
+.seg button{border:0;background:transparent;color:var(--muted);font-weight:800;font-size:.86rem;padding:8px 14px;border-radius:9px}
+.seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:0 2px 8px rgba(0,0,0,.10)}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0 6px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px;box-shadow:0 4px 14px rgba(10,46,68,.05)}
+.kpi span{display:block;color:var(--muted);font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em}
+.kpi b{font-family:Sora,sans-serif;font-size:1.16rem}
+.kpi em{font-style:normal;font-size:.74rem;font-weight:800;color:var(--teal-dark);background:var(--teal-soft);padding:2px 7px;border-radius:999px;white-space:nowrap}
+.kpi em.down{color:var(--coral);background:color-mix(in srgb,var(--coral) 14%,transparent)}
+@media(max-width:520px){.kpi{padding:10px}.kpi b{font-size:1rem;display:block}.kpi em{display:inline-block;margin-top:3px}}
+.chart-wrap{position:relative;margin-top:10px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 10px 6px}
+.chart{width:100%;height:auto;display:block}
+.bar{cursor:pointer;transition:opacity .18s ease}
+.bar-hit{fill:transparent;cursor:pointer}
+.bar-hit:focus{outline:none}
+.bar-hit:focus-visible{fill:color-mix(in srgb,var(--amber) 18%,transparent)}
+.val-label{fill:var(--ink);font-size:11px;font-weight:700;font-family:"JetBrains Mono",monospace;paint-order:stroke;stroke:var(--surface);stroke-width:4px;stroke-linejoin:round}
+.axis{fill:var(--muted);font-size:10.5px;font-weight:700;font-family:"JetBrains Mono",monospace}
+.grid-line{stroke:var(--line);stroke-width:1;stroke-dasharray:3 5}
+.base-line{stroke:var(--line);stroke-width:1.5}
+.target-line{fill:none;stroke:var(--amber);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.target-dot{fill:var(--surface);stroke:var(--amber);stroke-width:3}
+.chart-tip{position:absolute;pointer-events:none;background:var(--navy);color:var(--navy-ink);border-radius:11px;padding:9px 12px;font-size:.8rem;font-weight:700;line-height:1.45;opacity:0;transform:translate(-50%,-112%);transition:opacity .15s ease;white-space:nowrap;box-shadow:0 10px 24px rgba(10,46,68,.3);z-index:3}
+@media(prefers-color-scheme:dark){.chart-tip{background:var(--teal);color:#06231f}}
+.chart-tip.show{opacity:1}
+.chart-tip small{display:block;opacity:.78;font-weight:700}
+.dash-note{color:var(--muted);font-size:.8rem;border-top:1px solid var(--line);padding-top:12px;margin-top:14px}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:.82rem;font-weight:700;color:var(--muted);margin-top:12px}
+.legend i{width:12px;height:12px;border-radius:4px;display:inline-block;margin-right:6px;vertical-align:-1px;background:linear-gradient(180deg,#1ec8b8,var(--teal-dark))}
+.legend i.line{width:20px;height:4px;border-radius:99px;background:var(--amber);vertical-align:2px;position:relative}
+.legend i.line::after{content:"";position:absolute;left:50%;top:50%;width:8px;height:8px;border-radius:50%;background:var(--surface);border:2.5px solid var(--amber);transform:translate(-50%,-50%)}
+
+/* ---------- sections ---------- */
+section{padding:48px 0}
+.sec-head{max-width:42rem;margin-bottom:28px}
+.sec-num{font-family:"JetBrains Mono",monospace;font-size:.8rem;font-weight:700;color:var(--teal)}
+.sec-head h2{font-size:clamp(1.65rem,3.4vw,2.25rem);font-weight:800;letter-spacing:-.015em;margin-top:6px}
+.sec-head p{color:var(--muted);margin-top:10px}
+
+/* why shortlist */
+.why{background:var(--navy);color:var(--navy-ink);border-radius:26px;padding:36px}
+@media(prefers-color-scheme:dark){.why{border:1px solid var(--line)}}
+@media(max-width:640px){.why{padding:26px 22px}}
+.why h2{font-size:clamp(1.5rem,3vw,2rem);font-weight:800}
+.why .sub{opacity:.78;margin-top:8px;max-width:38rem}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:28px}
+@media(max-width:900px){.why-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.why-grid{grid-template-columns:1fr}}
+.why-item{padding:20px 20px 4px 0;border-top:1px solid rgba(255,255,255,.18)}
+.why-item .n{font-family:"JetBrains Mono",monospace;font-weight:700;color:var(--amber);font-size:.85rem}
+.why-item h3{font-size:1.05rem;margin:8px 0 6px}
+.why-item p{opacity:.8;font-size:.92rem}
+
+/* projects */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:820px){.grid{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column}
+.card-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.tag{font-family:"JetBrains Mono",monospace;font-size:.73rem;font-weight:700;color:var(--teal-dark);background:var(--teal-soft);padding:5px 10px;border-radius:999px}
+.outcome{font-size:.78rem;font-weight:800;color:#7a5205;background:var(--amber-soft);padding:5px 10px;border-radius:999px}
+@media(prefers-color-scheme:dark){.outcome{color:var(--amber)}}
+.card h3{font-size:1.28rem;margin:14px 0 8px}
+.result{background:var(--teal-soft);border-radius:14px;padding:14px 16px;margin-top:6px}
+.result b{display:block;font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--teal-dark);margin-bottom:4px}
+.result p{font-weight:700;font-size:.98rem}
+.pc{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}
+@media(max-width:520px){.pc{grid-template-columns:1fr}}
+.pc b{display:block;font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:4px}
+.pc p{color:var(--muted);font-size:.92rem}
+.tools{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px;padding-top:16px;border-top:1px solid var(--line)}
+.chip{font-family:"JetBrains Mono",monospace;font-size:.77rem;font-weight:700;background:var(--surface2);padding:6px 11px;border-radius:999px}
+
+/* skills proof */
+.skill-table{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.skill-row{display:grid;grid-template-columns:210px 1fr 1fr;gap:20px;padding:20px 24px;border-top:1px solid var(--line);align-items:start}
+.skill-row:first-child{border-top:0;background:var(--surface2);padding:13px 24px;font-size:.74rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+.skill-row h3{font-size:1.02rem}
+.skill-row .proof{font-weight:700}
+.skill-row p{color:var(--muted);font-size:.93rem}
+.skill-row p.proof{color:var(--ink)}
+@media(max-width:760px){.skill-row{grid-template-columns:1fr;gap:6px;padding:18px 20px}.skill-row:first-child{display:none}.skill-row p::before{content:attr(data-label);display:block;font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--teal);margin-bottom:2px}}
+
+/* experience */
+.exp-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:18px;align-items:start}
+@media(max-width:820px){.exp-grid{grid-template-columns:1fr}}
+.timeline{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:8px 24px}
+.t-item{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:22px 0;border-top:1px solid var(--line)}
+.t-item:first-child{border-top:0}
+@media(max-width:560px){.t-item{grid-template-columns:1fr;gap:5px}}
+.t-when{font-family:"JetBrains Mono",monospace;font-size:.82rem;font-weight:700;color:var(--teal)}
+.t-item h3{font-size:1.12rem}
+.t-item .where{color:var(--muted);font-weight:700;font-size:.92rem;margin:3px 0 8px}
+.t-item li{color:var(--muted);font-size:.95rem}
+.t-item ul{margin:0;padding-left:18px;display:grid;gap:5px}
+.edu-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.edu-card+.edu-card{margin-top:18px}
+.edu-card .yr{font-family:"JetBrains Mono",monospace;font-size:.8rem;font-weight:700;color:var(--teal)}
+.edu-card h3{font-size:1.08rem;margin:8px 0 4px}
+.edu-card p{color:var(--muted);font-size:.93rem}
+
+/* first 30 days */
+.days{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:820px){.days{grid-template-columns:1fr}}
+.day{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.day .when{font-family:"JetBrains Mono",monospace;font-weight:700;color:var(--amber);font-size:.84rem}
+.day h3{font-size:1.08rem;margin:9px 0 7px}
+.day p{color:var(--muted);font-size:.94rem}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:820px){.svc{grid-template-columns:1fr}}
+.svc .card p.desc{color:var(--muted);font-size:.95rem}
+.price{font-family:Sora,sans-serif;font-weight:800;font-size:1.3rem;margin-top:16px}
+.price span{font-size:.85rem;color:var(--muted);font-family:Manrope,sans-serif;font-weight:700}
+
+/* hr summary + contact */
+.hr-box{background:var(--surface);border:2px solid var(--teal);border-radius:var(--radius);padding:28px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:start}
+@media(max-width:700px){.hr-box{grid-template-columns:1fr}}
+.hr-box h3{font-size:1.2rem;margin-bottom:12px}
+.hr-box p{color:var(--muted);font-size:.97rem;max-width:46rem}
+.hr-box p+p{margin-top:9px}
+.hr-box strong{color:var(--ink)}
+.hr-box .btn{border:0}
+.contact{background:var(--navy);border-radius:26px;padding:38px;color:var(--navy-ink);display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;margin-top:18px}
+@media(prefers-color-scheme:dark){.contact{border:1px solid var(--line)}}
+@media(max-width:820px){.contact{grid-template-columns:1fr;padding:28px 22px}}
+.contact h2{font-size:clamp(1.65rem,3.4vw,2.25rem);font-weight:800}
+.contact .lede{opacity:.82;margin-top:12px}
+.contact .cta-row{margin-top:22px}
+.btn-amber{background:var(--amber);color:#3a2705}
+.btn-outline{background:transparent;color:var(--navy-ink);border-color:rgba(255,255,255,.35)}
+.contact-rows{display:grid;gap:10px}
+.c-row{display:flex;align-items:center;justify-content:space-between;gap:12px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:14px;padding:12px 16px;min-height:56px}
+.c-row small{display:block;opacity:.7;font-weight:700;font-size:.72rem;text-transform:uppercase;letter-spacing:.06em}
+.c-row b{font-size:.98rem;word-break:break-all}
+.c-row a{color:inherit;text-decoration:none}
+.copy-btn{background:var(--amber);color:#3a2705;border:0;font-weight:800;border-radius:10px;padding:9px 14px;flex:none;text-decoration:none;display:inline-flex;align-items:center;min-height:40px}
+footer{padding:30px 0 44px;color:var(--muted);font-size:.88rem;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+
+/* mobile sticky contact bar */
+.mobile-bar{display:none}
+@media(max-width:760px){
+  body{padding-bottom:calc(74px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .mobile-bar{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:40;background:color-mix(in srgb,var(--surface) 94%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:10px 14px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .mobile-bar a{text-align:center;text-decoration:none;font-weight:800;border-radius:12px;padding:12px 6px;min-height:48px;display:flex;align-items:center;justify-content:center}
+  .mobile-bar .mb-call{background:var(--teal);color:#fff}
+  @media(prefers-color-scheme:dark){.mobile-bar .mb-call{color:#06231f}}
+  .mobile-bar .mb-mail{background:var(--navy);color:var(--navy-ink)}
+  .mobile-bar .mb-proj{background:var(--surface2);color:var(--ink)}
+}
+
+/* ---------- dynamic layer ---------- */
+#scrollProgress{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--amber);transform:scaleX(0);transform-origin:0 50%;z-index:60}
+.theme-btn{color:var(--ink);background:var(--surface);border:1px solid var(--line);font-weight:800;font-size:.88rem;padding:9px 14px;border-radius:999px;min-height:42px;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.theme-btn:hover{border-color:var(--teal);color:var(--teal-dark)}
+:root[data-theme="dark"]{--bg:#08161f;--surface:#0f2534;--surface2:#16303f;--ink:#edf5f7;--muted:#a7bfca;--line:#234050;--teal:#2fc4ba;--teal-dark:#2fc4ba;--teal-soft:#123b3d;--navy:#0f2534;--amber:#f2b95c;--amber-soft:#3a2c14;--shadow:0 20px 50px rgba(0,0,0,.4)}
+:root[data-theme="light"]{--bg:#edf1f4;--surface:#ffffff;--surface2:#e6edf1;--ink:#0c2233;--muted:#4f6b7a;--line:#d3dee5;--teal:#07847d;--teal-dark:#06665f;--teal-soft:#dcf2ef;--navy:#0a2e44;--amber:#e9a13b;--amber-soft:#fdf0da;--shadow:0 20px 50px rgba(10,46,68,.13)}
+:root[data-theme="dark"] .avatar{background:var(--teal);color:#06231f}
+:root[data-theme="light"] .avatar{background:var(--navy);color:var(--navy-ink)}
+:root[data-theme="dark"] .nav-links a.active,:root[data-theme="dark"] .nav-links a.nav-cta.active,:root[data-theme="dark"] .btn-teal,:root[data-theme="dark"] .mobile-bar .mb-call{color:#06231f}
+:root[data-theme="light"] .nav-links a.active,:root[data-theme="light"] .nav-links a.nav-cta.active,:root[data-theme="light"] .btn-teal,:root[data-theme="light"] .mobile-bar .mb-call{color:#fff}
+:root[data-theme="dark"] .nav-links a.nav-cta{background:var(--amber);border-color:var(--amber);color:#3a2705}
+:root[data-theme="light"] .nav-links a.nav-cta{background:var(--navy);border-color:var(--navy);color:var(--navy-ink)}
+:root[data-theme="dark"] .btn-primary{background:var(--teal);color:#06231f}
+:root[data-theme="light"] .btn-primary{background:var(--navy);color:var(--navy-ink)}
+:root[data-theme="dark"] .why,:root[data-theme="dark"] .contact{border:1px solid var(--line)}
+:root[data-theme="light"] .why,:root[data-theme="light"] .contact{border:0}
+:root[data-theme="dark"] .outcome{color:var(--amber)}
+:root[data-theme="light"] .outcome{color:#7a5205}
+:root[data-theme="dark"] .chart-tip{background:var(--teal);color:#06231f}
+:root[data-theme="light"] .chart-tip{background:var(--navy);color:var(--navy-ink)}
+#liveTime{font-family:"JetBrains Mono",monospace;font-size:.78rem;color:var(--muted);font-weight:700}
+#rotatePhrase{display:inline-block;transition:opacity .3s ease,transform .3s ease}
+#rotatePhrase.swap{opacity:0;transform:translateY(6px)}
+.dash{transition:transform .25s ease}
+.month-controls{display:flex;align-items:center;gap:12px;margin-top:14px;flex-wrap:wrap}
+.play-btn{background:var(--teal);color:#fff;border:0;font-weight:800;border-radius:999px;padding:9px 16px;min-height:42px;flex:none}
+:root[data-theme="dark"] .play-btn{color:#06231f}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .play-btn{color:#06231f}}
+.month-controls input[type="range"]{flex:1;min-width:130px;accent-color:var(--teal);height:42px;cursor:pointer}
+.month-detail{flex:1 1 100%;background:var(--surface2);border-radius:12px;padding:10px 14px;font-family:"JetBrains Mono",monospace;font-size:.82rem;font-weight:700;line-height:1.5}
+.month-detail b{color:var(--teal-dark)}
+.ticker{overflow:hidden;border-bottom:1px solid var(--line);background:var(--surface);padding:13px 0}
+.ticker-track{display:flex;gap:0;width:max-content;animation:tick 26s linear infinite}
+.ticker:hover .ticker-track{animation-play-state:paused}
+.ticker-track span{font-family:"JetBrains Mono",monospace;font-weight:700;font-size:.88rem;color:var(--muted);padding:0 18px;white-space:nowrap}
+.ticker-track span i{font-style:normal;color:var(--amber);margin-left:36px}
+@keyframes tick{to{transform:translateX(-50%)}}
+.filter-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:18px}
+.filter-btn{background:var(--surface);color:var(--ink);border:1px solid var(--line);font-weight:800;font-size:.9rem;padding:10px 17px;border-radius:999px;min-height:44px;transition:background .15s ease,color .15s ease,border-color .15s ease}
+.filter-btn:hover{border-color:var(--teal);color:var(--teal-dark)}
+.filter-btn[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
+:root[data-theme="dark"] .filter-btn[aria-pressed="true"]{color:#06231f}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .filter-btn[aria-pressed="true"]{color:#06231f}}
+#projectCount{color:var(--muted);font-size:.88rem;font-weight:700;margin-left:auto}
+.card.hide{display:none}
+@keyframes cardIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.card.enter{animation:cardIn .38s ease both}
+.skill-row[data-skill]{cursor:pointer;transition:background .15s ease}
+.skill-row[data-skill]:hover{background:var(--surface2)}
+.skill-row.selected{background:var(--teal-soft)}
+.skill-hint{color:var(--muted);font-size:.88rem;font-weight:700;margin:-14px 0 16px}
+.step-track{height:6px;background:var(--surface2);border-radius:99px;overflow:hidden;margin-bottom:18px}
+.step-fill{height:100%;width:33.33%;background:linear-gradient(90deg,var(--teal),var(--amber));border-radius:99px;transition:width .45s ease}
+.day[data-step]{cursor:pointer;transition:border-color .18s ease,box-shadow .18s ease,transform .18s ease}
+.day[data-step]:hover{border-color:var(--teal)}
+.day[data-step].active{border-color:var(--teal);box-shadow:0 14px 34px rgba(7,132,125,.16)}
+.day[data-step].active .when{color:var(--teal-dark)}
+#backTop{position:fixed;right:18px;bottom:24px;z-index:45;width:50px;height:50px;border-radius:50%;border:1px solid var(--line);background:var(--navy);color:var(--navy-ink);font-size:1.15rem;font-weight:800;box-shadow:var(--shadow);display:none}
+#backTop.show{display:block}
+@media(max-width:760px){#backTop{bottom:calc(92px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}}
+@media print{#scrollProgress,#backTop,.ticker,.filter-row,.month-controls,.theme-btn,.step-track{display:none!important}}
+
+
+/* ---------- professional polish ---------- */
+nav{box-shadow:0 6px 24px rgba(10,46,68,.07)}
+.nav-links{margin-left:auto}
+@media(max-width:860px){
+  .brand{order:1}.theme-btn{order:2;margin-left:auto;padding:8px 12px;min-height:40px}
+  .nav-links{order:3;margin-left:0}
+  .nav-links a{padding:8px 11px;font-size:.83rem;min-height:40px}
+}
+.hero-band{background-image:radial-gradient(560px 320px at 88% -60px,color-mix(in srgb,var(--teal) 20%,transparent),transparent 70%),radial-gradient(460px 300px at -80px 110%,color-mix(in srgb,var(--amber) 16%,transparent),transparent 70%),radial-gradient(color-mix(in srgb,var(--teal) 15%,transparent) 1.3px,transparent 1.4px);background-size:auto,auto,22px 22px}
+.badge{max-width:100%;box-shadow:0 4px 14px rgba(10,46,68,.06)}
+#liveTime{white-space:nowrap}
+@media(max-width:520px){.badge{font-size:.82rem;border-radius:18px;padding:8px 13px}}
+.hero h1{background:linear-gradient(92deg,var(--ink) 52%,var(--teal) 115%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1::after{content:"";display:block;width:88px;height:6px;border-radius:99px;margin-top:16px;background:linear-gradient(90deg,var(--amber),var(--teal))}
+.btn{transition:transform .16s ease,box-shadow .16s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(10,46,68,.18)}
+.quickfacts{box-shadow:0 10px 28px rgba(10,46,68,.07)}
+.impact b{color:var(--teal-dark);font-size:1.7rem}
+.dash{border-top:5px solid var(--teal);box-shadow:0 28px 60px rgba(10,46,68,.17)}
+.live-pill{display:inline-block;font-family:"JetBrains Mono",monospace;font-size:.68rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--teal-dark);background:var(--teal-soft);padding:4px 10px;border-radius:999px;margin-bottom:8px}
+.kpi{transition:transform .16s ease,box-shadow .16s ease}
+.kpi:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(10,46,68,.10)}
+.ticker{background:#0a2e44;border-bottom:0}
+.ticker-track span{color:#d7e7ee}
+section{padding:56px 0}
+.sec-num{display:inline-block;background:var(--teal-soft);padding:5px 12px;border-radius:999px;letter-spacing:.04em}
+.sec-head h2{font-size:clamp(1.8rem,3.6vw,2.45rem)}
+.why{background:linear-gradient(135deg,#0a2e44 30%,#07575c 135%);box-shadow:0 28px 60px rgba(10,46,68,.22)}
+.why-item .n{font-size:1rem}
+.card{transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.card:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--teal) 55%,var(--line));box-shadow:0 20px 44px rgba(10,46,68,.13)}
+.skill-table,.timeline,.edu-card{box-shadow:0 12px 32px rgba(10,46,68,.06)}
+.contact{background:linear-gradient(135deg,#0a2e44 30%,#07575c 140%);box-shadow:0 28px 60px rgba(10,46,68,.22)}
+.hr-box{box-shadow:0 16px 40px rgba(7,132,125,.12)}
+@media(max-width:520px){.impact b{font-size:1.4rem}section{padding:44px 0}}
+
+
+/* ---------- live project visuals (not static images) ---------- */
+.live-viz{margin-top:18px;background:linear-gradient(155deg,var(--surface2),var(--teal-soft) 170%);border:1px solid var(--line);border-radius:16px;padding:14px;position:relative;overflow:hidden}
+.live-viz::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.28) 48%,transparent 62%);transform:translateX(-120%);pointer-events:none}
+.card:hover .live-viz::after{transform:translateX(120%);transition:transform .9s ease}
+@media(prefers-color-scheme:dark){.live-viz::after{background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.10) 48%,transparent 62%)}}
+.viz-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.viz-live{display:inline-flex;align-items:center;gap:7px;font-family:"JetBrains Mono",monospace;font-size:.68rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--teal-dark)}
+.viz-live i{width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 0 color-mix(in srgb,var(--teal) 55%,transparent);animation:vizPulse 1.8s ease-out infinite}
+@keyframes vizPulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--teal) 55%,transparent)}70%{box-shadow:0 0 0 9px transparent}100%{box-shadow:0 0 0 0 transparent}}
+.viz-metric{font-family:Sora,sans-serif;font-size:1.02rem;color:var(--ink)}
+.viz-replay{background:var(--surface);border:1px solid var(--line);color:var(--ink);font-weight:800;font-size:.78rem;border-radius:999px;padding:6px 12px;min-height:36px}
+.viz-replay:hover{border-color:var(--teal);color:var(--teal-dark)}
+.viz-controls{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.viz-controls button{background:var(--surface);border:1px solid var(--line);color:var(--muted);font-weight:800;font-size:.8rem;border-radius:999px;padding:7px 13px;min-height:38px;transition:background .15s ease,color .15s ease,border-color .15s ease}
+.viz-controls button:hover{border-color:var(--teal);color:var(--teal-dark)}
+.viz-controls button[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
+:root[data-theme="dark"] .viz-controls button[aria-pressed="true"]{color:#06231f}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .viz-controls button[aria-pressed="true"]{color:#06231f}}
+.viz-stage{margin-top:10px;background:var(--surface);border:1px solid var(--line);border-radius:13px;padding:12px 10px 8px;min-height:150px}
+.viz-stage svg{width:100%;height:auto;display:block}
+.viz-bar{cursor:pointer;transition:opacity .18s ease}
+.viz-hit{fill:transparent;cursor:pointer}
+.viz-hit:focus{outline:none}
+.viz-hit:focus-visible{fill:color-mix(in srgb,var(--amber) 20%,transparent)}
+.viz-insight{margin-top:11px;font-size:.86rem;font-weight:700;color:var(--muted);min-height:1.35em}
+.viz-insight b{color:var(--teal-dark)}
+.pipe{display:grid;grid-template-columns:1fr auto 1fr auto 1fr auto 1fr;align-items:stretch;gap:6px;padding:8px 2px 4px}
+@media(max-width:520px){.pipe{grid-template-columns:1fr 1fr;gap:8px}.pipe .pipe-arrow{display:none}}
+.pipe-step{background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center;font-size:.78rem;font-weight:800;line-height:1.35;opacity:.35;transform:translateY(6px);transition:opacity .35s ease,transform .35s ease,border-color .35s ease,background .35s ease}
+.pipe-step small{display:block;color:var(--muted);font-weight:700;font-size:.7rem;margin-top:3px}
+.pipe-step.on{opacity:1;transform:none;border-color:var(--teal);background:var(--teal-soft)}
+.pipe-step.warn.on{border-color:var(--coral);background:color-mix(in srgb,var(--coral) 12%,var(--surface))}
+.pipe-arrow{align-self:center;color:var(--teal);font-weight:800}
+.effort{margin-top:14px;padding:0 2px 6px}
+.effort span{font-size:.74rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.effort-track{height:14px;background:var(--surface2);border-radius:99px;overflow:hidden;margin-top:6px}
+.effort-fill{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--amber),var(--coral));transition:width .8s cubic-bezier(.22,1,.36,1)}
+.effort-fill.good{background:linear-gradient(90deg,#1ec8b8,var(--teal-dark))}
+.flow-count{font-family:Sora,sans-serif;font-size:1.7rem;font-weight:800;text-align:center;padding:10px 0 2px;color:var(--teal-dark)}
+.flow-count small{display:block;font-family:Manrope,sans-serif;font-size:.78rem;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-top:2px}
+.card{transform-style:preserve-3d;will-change:transform}
+@media print{.live-viz::after,.viz-replay,.viz-controls{display:none!important}}
+
+@media print{nav,.mobile-bar,.cta-row,.copy-btn,.seg{display:none!important}body{background:#fff}section{padding:22px 0}}
+</style>
+</head>
+<body>
+<div id="scrollProgress" aria-hidden="true"></div>
+
+<nav aria-label="Portfolio sections">
+  <div class="nav-in">
+    <div class="brand"><span class="avatar" aria-hidden="true">AA</span><span>Abdul Aziz<small>● Immediately available</small></span></div>
+    <div class="nav-links">
+      <a href="#why">Why me</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#first30">First 30 days</a><a href="#services">Services</a><a class="nav-cta" href="#contact">Contact</a>
+    </div>
+    <button type="button" class="theme-btn" id="themeBtn" aria-label="Switch colour theme">☾ Dark</button>
+  </div>
+</nav>
+
+<div class="hero-band">
+<header class="wrap hero">
+  <div>
+    <span class="badge"><span class="dot" aria-hidden="true"></span> <span>Immediately available · No notice period</span> <span id="liveTime" aria-label="Current time in India"></span></span>
+    <h1>Abdul Aziz</h1>
+    <p class="value">I build <em id="rotatePhrase">dashboards &amp; reports</em> that managers can read in a minute.</p>
+    <p class="lede">Power BI, Tableau, Excel, SQL and Python reporting on sales and inventory data. I personally maintain 10+ dashboards and reports on datasets of 10,000–50,000 records — the work below shows exactly what I can do for your team.</p>
+    <dl class="quickfacts">
+      <div><dt>Location</dt><dd>New Delhi, Gurgaon, Noida</dd></div>
+      <div><dt>Experience</dt><dd>1 yr 2 mo, current role</dd></div>
+      <div><dt>Work mode</dt><dd>Hybrid / Remote / Office</dd></div>
+      <div><dt>Education</dt><dd>PG Program in Data Science · B.Tech CSE</dd></div>
+    </dl>
+    <div class="cta-row">
+      <a class="btn btn-teal" href="tel:+917742013577">Call +91 77420 13577</a>
+      <a class="btn btn-primary" href="mailto:aziz.2001jan@gmail.com">Email me</a>
+      <a class="btn btn-ghost" href="#projects">See proof of work ↓</a>
+    </div>
+    <div class="impact">
+      <div><b data-count="10" data-suffix="+">10+</b><span>dashboards &amp; reports maintained</span></div>
+      <div><b data-count="50" data-suffix="k">50k</b><span>records in working datasets</span></div>
+      <div><b data-count="5" data-suffix="">5</b><span>core tools, from Power BI to Python</span></div>
+    </div>
+  </div>
+
+  <div class="dash" aria-label="Interactive sample dashboard">
+    <div class="dash-head">
+      <div>
+        <span class="live-pill">● Interactive sample</span>
+        <h2 id="dashTitle">Sales performance</h2>
+        <p id="dashSub">Monthly revenue vs target · sample data</p>
+      </div>
+      <div class="seg" role="group" aria-label="Choose dashboard view">
+        <button type="button" id="btnSales" aria-pressed="true">Sales</button>
+        <button type="button" id="btnInv" aria-pressed="false">Inventory</button>
+      </div>
+    </div>
+    <div class="kpis" id="kpis"></div>
+    <div class="chart-wrap">
+      <svg class="chart" id="chart" viewBox="0 0 460 226" role="img" aria-label="Bar chart of monthly values"></svg>
+      <div class="chart-tip" id="chartTip" aria-hidden="true"></div>
+    </div>
+    <div class="legend"><span><i aria-hidden="true"></i><span id="legA">Revenue</span></span><span><i class="line" aria-hidden="true"></i><span id="legB">Target</span></span><span style="margin-left:auto;font-size:.78rem">Tap a bar for values</span></div>
+    <div class="month-controls">
+      <button type="button" class="play-btn" id="playMonths" aria-pressed="false">▶ Play months</button>
+      <input type="range" id="monthSlider" min="0" max="5" step="1" value="5" aria-label="Select month">
+      <div class="month-detail" id="monthDetail"></div>
+    </div>
+    <p class="dash-note">A live sample of my dashboard style — recreated with sample data, no company data shown. This is the clarity your team gets every week.</p>
+  </div>
+</header>
+</div>
+
+<div class="ticker" aria-label="Tools: Power BI, DAX, Tableau, Excel, Power Query, SQL, Python">
+  <div class="ticker-track" id="tickerTrack"><span>Power BI<i>◆</i></span><span>DAX<i>◆</i></span><span>Tableau<i>◆</i></span><span>Excel<i>◆</i></span><span>Power Query<i>◆</i></span><span>Pivot Tables<i>◆</i></span><span>XLOOKUP<i>◆</i></span><span>SQL<i>◆</i></span><span>Python<i>◆</i></span><span>Web scraping<i>◆</i></span></div>
+</div>
+
+<main class="wrap">
+
+  <section id="why" style="padding-top:40px">
+    <div class="why">
+      <h2>Why shortlist me</h2>
+      <p class="sub">Four reasons, in the order an HR screen usually checks them.</p>
+      <div class="why-grid">
+        <div class="why-item"><span class="n">01</span><h3>Ready to start now</h3><p>Immediately available with no notice period. Location: New Delhi, Gurgaon, Noida — open to hybrid, remote and office roles.</p></div>
+        <div class="why-item"><span class="n">02</span><h3>Proven, current work</h3><p>1 year 2 months in my current role, personally maintaining 10+ live dashboards and Excel reports — not just course projects.</p></div>
+        <div class="why-item"><span class="n">03</span><h3>Full reporting stack</h3><p>Power BI and Tableau for dashboards, Excel Power Query for MIS automation, SQL and Python underneath — one hire covers the whole pipeline.</p></div>
+        <div class="why-item"><span class="n">04</span><h3>Business-ready output</h3><p>KPIs, target tracking and stock alerts presented so a manager acts in a minute — see the interactive sample above and projects below.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="sec-head">
+      <span class="sec-num">01 · PROOF OF WORK</span>
+      <h2>Projects: result first</h2>
+      <p>Four projects from my day-to-day work. Each leads with the result, then the problem and what I changed. Each visual below is a <strong>live sample you can tap and switch</strong> — not a static image — recreated with sample data, so no company data is shown.</p>
+    </div>
+    <div class="filter-row" role="group" aria-label="Filter projects by tool">
+      <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All projects</button>
+      <button type="button" class="filter-btn" data-filter="bi" aria-pressed="false">Power BI / Tableau</button>
+      <button type="button" class="filter-btn" data-filter="excel" aria-pressed="false">Excel / MIS</button>
+      <button type="button" class="filter-btn" data-filter="data" aria-pressed="false">SQL / Python</button>
+      <span id="projectCount" aria-live="polite">Showing 4 projects</span>
+    </div>
+    <div class="grid" id="projectGrid">
+
+      <article class="card" data-cat="bi">
+        <div class="card-top"><span class="tag">Project 01 · Power BI · DAX</span><span class="outcome">Manager-ready in 1 minute</span></div>
+        <h3>Sales Performance Dashboard</h3>
+        <div class="result"><b>The result</b><p>One dashboard for revenue, growth and target progress — part of the 10+ reports I maintain on 10,000–50,000-record datasets.</p></div>
+        <div class="pc">
+          <div><b>The problem</b><p>Sales performance was spread across raw exports, so revenue, growth and target progress were hard to see in one place.</p></div>
+          <div><b>What I changed</b><p>Built interactive Power BI reports with KPIs, trends and drill-downs by product and period, plus DAX measures for growth, share and variance vs target.</p></div>
+        </div>
+        <div class="live-viz" data-viz="sales"><div class="viz-head"><span class="viz-live"><i aria-hidden="true"></i>Live sample — tap &amp; explore</span><b class="viz-metric">Revenue ₹52L · Dec</b><button type="button" class="viz-replay" aria-label="Replay animation">↻ Replay</button></div><div class="viz-controls" role="group" aria-label="Switch sample view"><button type="button" data-mode="revenue" aria-pressed="true">Revenue</button><button type="button" data-mode="orders" aria-pressed="false">Orders</button><button type="button" data-mode="growth" aria-pressed="false">Growth %</button></div><div class="viz-stage"></div><p class="viz-insight" aria-live="polite"></p></div>
+        <div class="tools"><span class="chip">Power BI</span><span class="chip">DAX</span><span class="chip">Excel</span><span class="chip">Revenue &amp; target tracking</span></div>
+      </article>
+
+      <article class="card" data-cat="bi">
+        <div class="card-top"><span class="tag">Project 02 · Tableau · Excel</span><span class="outcome">Stock issues spotted early</span></div>
+        <h3>Inventory &amp; Stock Reporting Dashboard</h3>
+        <div class="result"><b>The result</b><p>Inventory position visible at a glance, so the team can act before slow or fast-moving stock becomes a problem.</p></div>
+        <div class="pc">
+          <div><b>The problem</b><p>Stock levels and movement were difficult to follow, so slow-moving and fast-moving items were spotted late.</p></div>
+          <div><b>What I changed</b><p>Created Tableau and Excel views of stock-on-hand, movement and ageing, with category and item-level breakdowns for regular reviews.</p></div>
+        </div>
+        <div class="live-viz" data-viz="inventory"><div class="viz-head"><span class="viz-live"><i aria-hidden="true"></i>Live sample — tap &amp; explore</span><b class="viz-metric">96 units · Cat. C</b><button type="button" class="viz-replay" aria-label="Replay animation">↻ Replay</button></div><div class="viz-controls" role="group" aria-label="Switch sample view"><button type="button" data-mode="stock" aria-pressed="true">In stock</button><button type="button" data-mode="movement" aria-pressed="false">Movement</button><button type="button" data-mode="ageing" aria-pressed="false">Ageing risk</button></div><div class="viz-stage"></div><p class="viz-insight" aria-live="polite"></p></div>
+        <div class="tools"><span class="chip">Tableau</span><span class="chip">Excel</span><span class="chip">Stock levels &amp; movement</span></div>
+      </article>
+
+      <article class="card" data-cat="excel">
+        <div class="card-top"><span class="tag">Project 03 · Excel · Power Query</span><span class="outcome">No more manual copy-paste</span></div>
+        <h3>Excel MIS Reporting Pack</h3>
+        <div class="result"><b>The result</b><p>A repeatable refresh instead of rebuilding the report each cycle, with consistent summaries every time.</p></div>
+        <div class="pc">
+          <div><b>The problem</b><p>Recurring MIS reports meant manual copy-paste from raw files every cycle — slow and easy to get wrong.</p></div>
+          <div><b>What I changed</b><p>Automated the pack with Power Query to clean and merge raw exports, then Pivot Tables and XLOOKUP for structured summaries.</p></div>
+        </div>
+        <div class="live-viz" data-viz="mis"><div class="viz-head"><span class="viz-live"><i aria-hidden="true"></i>Live sample — tap &amp; explore</span><b class="viz-metric">One refresh</b><button type="button" class="viz-replay" aria-label="Replay animation">↻ Replay</button></div><div class="viz-controls" role="group" aria-label="Switch sample view"><button type="button" data-mode="automated" aria-pressed="true">Automated</button><button type="button" data-mode="manual" aria-pressed="false">Manual way</button></div><div class="viz-stage"></div><p class="viz-insight" aria-live="polite"></p></div>
+        <div class="tools"><span class="chip">Excel</span><span class="chip">Power Query</span><span class="chip">Pivot Tables</span><span class="chip">XLOOKUP</span></div>
+      </article>
+
+      <article class="card" data-cat="data">
+        <div class="card-top"><span class="tag">Project 04 · SQL · Python</span><span class="outcome">Data the team can trust</span></div>
+        <h3>SQL &amp; Python Data Cleaning Project</h3>
+        <div class="result"><b>The result</b><p>Analysis-ready tables feeding the BI tools, so reporting starts from clean, joined-up data.</p></div>
+        <div class="pc">
+          <div><b>The problem</b><p>Data arrived from separate sources with quality issues, so dashboards had nothing clean to build on.</p></div>
+          <div><b>What I changed</b><p>Used SQL joins, CTEs and window functions, plus Python for cleaning, analysis and web scraping, to pull the exact slice each question needs.</p></div>
+        </div>
+        <div class="live-viz" data-viz="sql"><div class="viz-head"><span class="viz-live"><i aria-hidden="true"></i>Live sample — tap &amp; explore</span><b class="viz-metric">50,000 records</b><button type="button" class="viz-replay" aria-label="Replay animation">↻ Replay</button></div><div class="viz-controls" role="group" aria-label="Switch sample view"><button type="button" data-mode="join" aria-pressed="true">SQL joins</button><button type="button" data-mode="clean" aria-pressed="false">Cleaning</button><button type="button" data-mode="scrape" aria-pressed="false">Scraping</button></div><div class="viz-stage"></div><p class="viz-insight" aria-live="polite"></p></div>
+        <div class="tools"><span class="chip">SQL</span><span class="chip">Python</span><span class="chip">Web scraping</span><span class="chip">Data cleaning</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="sec-head">
+      <span class="sec-num">02 · SKILLS WITH PROOF</span>
+      <h2>Every skill, backed by work</h2>
+      <p>No keyword stuffing — each tool below is tied to reporting I actually maintain.</p>
+    </div>
+    <p class="skill-hint">Tap a skill to highlight it — then use the project filters above to see it in action.</p>
+    <div class="skill-table">
+      <div class="skill-row"><span>Tool</span><span>What I do with it</span><span>Proof</span></div>
+      <div class="skill-row" data-skill>
+        <h3>Power BI · DAX</h3>
+        <p data-label="What I do">Interactive dashboards, KPI cards, drill-downs, DAX measures for growth, share and variance vs target.</p>
+        <p class="proof" data-label="Proof">Sales dashboard above; part of 10+ live reports.</p>
+      </div>
+      <div class="skill-row" data-skill>
+        <h3>Tableau</h3>
+        <p data-label="What I do">Stock-on-hand, movement and ageing views with category and item-level breakdowns.</p>
+        <p class="proof" data-label="Proof">Inventory reporting used for regular reviews.</p>
+      </div>
+      <div class="skill-row" data-skill>
+        <h3>Excel · Power Query</h3>
+        <p data-label="What I do">MIS packs, Pivot Tables, XLOOKUP, cleaning and merging raw exports into repeatable refreshes.</p>
+        <p class="proof" data-label="Proof">Automated MIS pack replacing manual copy-paste.</p>
+      </div>
+      <div class="skill-row" data-skill>
+        <h3>SQL</h3>
+        <p data-label="What I do">Joins, CTEs and window functions to build analysis-ready tables from separate sources.</p>
+        <p class="proof" data-label="Proof">Feeds the dashboards on 10,000–50,000 records.</p>
+      </div>
+      <div class="skill-row" data-skill>
+        <h3>Python</h3>
+        <p data-label="What I do">Data cleaning, analysis and web scraping to support the reporting pipeline.</p>
+        <p class="proof" data-label="Proof">Used alongside SQL in current role.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="sec-head">
+      <span class="sec-num">03 · BACKGROUND</span>
+      <h2>Experience &amp; education</h2>
+    </div>
+    <div class="exp-grid">
+      <div class="timeline">
+        <div class="t-item">
+          <div class="t-when">Current role<br>1 yr 2 mo</div>
+          <div>
+            <h3>Data Analyst</h3>
+            <p class="where">Grain &amp; Grit LLC</p>
+            <ul>
+              <li>Power BI, Tableau, Excel and SQL reporting on sales and inventory data</li>
+              <li>Personally maintain 10+ dashboards and Excel reports</li>
+              <li>Python and web-scraping work supporting the reporting pipeline</li>
+              <li>Working datasets of 10,000–50,000 records</li>
+            </ul>
+          </div>
+        </div>
+        <div class="t-item">
+          <div class="t-when">Freelance</div>
+          <div>
+            <h3>Dashboard &amp; reporting projects</h3>
+            <p class="where">Fiverr · abdulaziz1357</p>
+            <ul>
+              <li>Power BI / Tableau dashboards, Excel MIS reports, SQL and data cleaning</li>
+              <li>Project packages from $15 — details in Services below</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="edu-card">
+          <span class="yr">2024 – 2025</span>
+          <h3>PG Program in Data Science</h3>
+          <p>Data Trained — specialised training in data analysis and data-science methods.</p>
+        </div>
+        <div class="edu-card">
+          <span class="yr">2019 – 2023</span>
+          <h3>B.Tech, Computer Science &amp; Engineering</h3>
+          <p>Integral University — programming, databases and systems; the base for my SQL and Python work.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="first30">
+    <div class="sec-head">
+      <span class="sec-num">04 · ONBOARDING</span>
+      <h2>What I’d do in my first 30 days</h2>
+      <p>So you can picture the hire, not just the CV.</p>
+    </div>
+    <div class="step-track" aria-hidden="true"><div class="step-fill" id="stepFill"></div></div>
+    <div class="days">
+      <article class="day active" data-step="0" tabindex="0" role="button" aria-pressed="true"><span class="when">WEEK 1</span><h3>Learn your data</h3><p>Audit existing reports and data sources, understand the KPIs your managers actually check, and flag quick wins.</p></article>
+      <article class="day" data-step="1" tabindex="0" role="button" aria-pressed="false"><span class="when">WEEK 2</span><h3>Automate the manual work</h3><p>Replace copy-paste MIS cycles with Power Query / SQL refreshes so reporting is repeatable and consistent.</p></article>
+      <article class="day" data-step="2" tabindex="0" role="button" aria-pressed="false"><span class="when">WEEKS 3–4</span><h3>Ship a dashboard</h3><p>Deliver one manager-ready Power BI or Tableau dashboard — KPIs, trends and target tracking — and iterate with the team.</p></article>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="sec-head">
+      <span class="sec-num">05 · PROJECT WORK</span>
+      <h2>Prefer a project first?</h2>
+      <p>Alongside full-time roles, I take on project-based reporting and dashboard work on Fiverr as <strong>abdulaziz1357</strong> — a low-risk way to see my output.</p>
+    </div>
+    <div class="svc">
+      <article class="card"><span class="tag">Power BI · Tableau</span><h3>Dashboards, reports &amp; insights</h3><p class="desc">Interactive dashboards built from your data, with the KPIs and drill-downs your team actually needs.</p><p class="price">from $15 <span>on Fiverr</span></p></article>
+      <article class="card"><span class="tag">Excel · MIS</span><h3>Excel MIS reports &amp; cleaning</h3><p class="desc">MIS report packs, data cleaning, data entry and analysis in Excel — packages up to full reporting builds.</p><p class="price">from $15 <span>on Fiverr</span></p></article>
+      <article class="card"><span class="tag">SQL · Data</span><h3>Data entry, cleaning &amp; SQL</h3><p class="desc">Data entry and cleaning, SQL queries and reports that turn raw tables into answers.</p><p class="price">from $20 <span>on Fiverr</span></p></article>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="hr-box">
+      <div>
+        <h3>30-second summary for HR</h3>
+        <div id="shareText">
+          <p><strong>Abdul Aziz — New Delhi, Gurgaon, Noida; immediately available (no notice period).</strong> 1 year 2 months in my current role at Grain &amp; Grit LLC, personally maintaining 10+ Power BI, Tableau and Excel dashboards/reports on sales and inventory datasets of 10,000–50,000 records.</p>
+          <p><strong>Core skills:</strong> Power BI &amp; DAX, Tableau, Excel (Power Query, Pivot Tables, XLOOKUP), SQL (joins, CTEs, window functions) and Python.</p>
+          <p><strong>Impact:</strong> replaced manual MIS copy-paste with automated refreshes and built manager-ready dashboards for revenue vs target and stock movement.</p>
+          <p><strong>Location:</strong> New Delhi, Gurgaon, Noida. <strong>Work mode:</strong> Hybrid / Remote / Office. Contact: +91 77420 13577 · aziz.2001jan@gmail.com · github.com/aziz0744</p>
+        </div>
+      </div>
+      <button type="button" class="btn btn-primary" id="copyShare">Copy this summary</button>
+    </div>
+
+    <div class="contact">
+      <div>
+        <h2>Let’s talk about your data</h2>
+        <p class="lede">Location: New Delhi, Gurgaon, Noida — and immediately available. Work mode: hybrid, remote or office. Project work welcome too.</p>
+        <div class="cta-row">
+          <a class="btn btn-amber" href="tel:+917742013577">Call +91 77420 13577</a>
+          <a class="btn btn-outline" href="mailto:aziz.2001jan@gmail.com">Email me</a>
+        </div>
+      </div>
+      <div class="contact-rows">
+        <div class="c-row">
+          <div><small>Phone</small><b><a href="tel:+917742013577">+91 77420 13577</a></b></div>
+          <a class="copy-btn" href="tel:+917742013577">Call</a>
+        </div>
+        <div class="c-row">
+          <div><small>Email</small><b><a href="mailto:aziz.2001jan@gmail.com">aziz.2001jan@gmail.com</a></b></div>
+          <button type="button" class="copy-btn" id="copyEmail">Copy</button>
+        </div>
+        <div class="c-row">
+          <div><small>GitHub</small><b><a href="https://github.com/aziz0744" target="_blank" rel="noopener">github.com/aziz0744</a></b></div>
+          <a class="copy-btn" href="https://github.com/aziz0744" target="_blank" rel="noopener">Visit ↗</a>
+        </div>
+        <div class="c-row"><div><small>Telegram</small><b>@Aziz0744</b></div></div>
+        <div class="c-row"><div><small>Fiverr</small><b>abdulaziz1357</b></div></div>
+        <div class="c-row"><div><small>Location · Work mode</small><b>New Delhi, Gurgaon, Noida · Hybrid / Remote / Office</b></div></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2027 Abdul Aziz</span>
+    <span>Power BI · Tableau · Excel · SQL · Python</span>
+  </footer>
+</main>
+
+<button type="button" id="backTop" aria-label="Back to top">↑</button>
+<div class="mobile-bar" aria-label="Quick contact">
+  <a class="mb-call" href="tel:+917742013577">Call</a>
+  <a class="mb-mail" href="mailto:aziz.2001jan@gmail.com">Email</a>
+  <a class="mb-proj" href="#projects">Projects</a>
+</div>
+
+<script>
+(function(){
+  var DATA = {
+    sales: {
+      title:"Sales performance", sub:"Monthly revenue vs target · sample data",
+      legA:"Revenue", legB:"Target", unit:function(v){return "₹"+v+"L";}, short:function(v){return "₹"+v+"L";},
+      kpis:[["Revenue","₹48.2L","▲ 12.4%",false],["Orders","3,842","▲ 6.1%",false],["Avg. order","₹1,255","▼ 1.8%",true]],
+      a:[32,38,35,44,47,52], b:[36,38,40,42,45,48]
+    },
+    inventory: {
+      title:"Inventory position", sub:"Units in stock vs reorder level · sample data",
+      legA:"In stock", legB:"Reorder level", unit:function(v){return (v/10).toFixed(1)+"k units";}, short:function(v){return (v/10).toFixed(1)+"k";},
+      kpis:[["Units in stock","12,480","▲ 3.2%",false],["SKUs tracked","864","— 0.0%",false],["Low-stock SKUs","37","▼ 18.0%",false]],
+      a:[58,52,49,55,61,57], b:[42,42,44,44,46,46]
+    }
+  };
+  var months=["Jul","Aug","Sep","Oct","Nov","Dec"];
+  var chart=document.getElementById("chart"), kpis=document.getElementById("kpis"), tip=document.getElementById("chartTip");
+  var NS="http://www.w3.org/2000/svg";
+  var reduceMotion=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var animId=null;
+  var curData=null, curBars=[], selMonth=5;
+  function el(name,attrs){var n=document.createElementNS(NS,name);for(var k in attrs)n.setAttribute(k,attrs[k]);return n;}
+  function render(key){
+    var d=DATA[key]; curData=d;
+    document.getElementById("dashTitle").textContent=d.title;
+    document.getElementById("dashSub").textContent=d.sub;
+    document.getElementById("legA").textContent=d.legA;
+    document.getElementById("legB").textContent=d.legB;
+    document.getElementById("btnSales").setAttribute("aria-pressed",key==="sales"?"true":"false");
+    document.getElementById("btnInv").setAttribute("aria-pressed",key==="inventory"?"true":"false");
+    kpis.innerHTML=d.kpis.map(function(k){
+      return '<div class="kpi"><span>'+k[0]+'</span><b>'+k[1]+'</b> <em class="'+(k[3]?"down":"")+'">'+k[2]+'</em></div>';
+    }).join("");
+    tip.className="chart-tip";
+    while(chart.firstChild)chart.removeChild(chart.firstChild);
+    if(animId)cancelAnimationFrame(animId);
+    var defs=el("defs",{});
+    defs.innerHTML='<linearGradient id="barGrad" x1="0" y1="0" x2="0" y2="1">'
+      +'<stop offset="0" stop-color="#1ec8b8"/><stop offset="1" stop-color="#06665f"/></linearGradient>'
+      +'<linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">'
+      +'<stop offset="0" stop-color="#e9a13b" stop-opacity=".22"/><stop offset="1" stop-color="#e9a13b" stop-opacity="0"/></linearGradient>';
+    chart.appendChild(defs);
+    var W=460,base=192,top=30,max=70,left=34,right=W-14;
+    [0,20,40,60].forEach(function(v){
+      var y=base-(base-top)*v/max;
+      chart.appendChild(el("line",{x1:left,x2:right,y1:y,y2:y,"class":v===0?"base-line":"grid-line"}));
+      var t=el("text",{x:left-8,y:y+3.5,"text-anchor":"end","class":"axis"});
+      t.textContent=v; chart.appendChild(t);
+    });
+    var slot=(right-left)/6, barW=38;
+    var centers=months.map(function(m,i){return left+slot*i+slot/2;});
+    function yFor(v){return base-(base-top)*v/max;}
+    var area="M"+centers[0]+","+yFor(d.b[0]);
+    centers.forEach(function(cx,i){if(i)area+=" L"+cx+","+yFor(d.b[i]);});
+    area+=" L"+centers[5]+","+base+" L"+centers[0]+","+base+" Z";
+    chart.appendChild(el("path",{d:area,fill:"url(#areaGrad)"}));
+    var bars=[], labels=[];
+    months.forEach(function(m,i){
+      var cx=centers[i], h=base-yFor(d.a[i]);
+      var bar=el("rect",{x:cx-barW/2,y:base,width:barW,height:0,rx:9,fill:"url(#barGrad)","class":"bar"});
+      chart.appendChild(bar); bars.push({node:bar,h:h});
+      var lab=el("text",{x:cx,y:base-h-9,"text-anchor":"middle","class":"val-label",opacity:0});
+      lab.textContent=d.short(d.a[i]);
+      chart.appendChild(lab); labels.push(lab);
+      var t=el("text",{x:cx,y:base+21,"text-anchor":"middle","class":"axis"});
+      t.textContent=m; chart.appendChild(t);
+    });
+    curBars=bars;
+    var pts=centers.map(function(cx,i){return cx+","+yFor(d.b[i]);}).join(" ");
+    var line=el("polyline",{points:pts,"class":"target-line"});
+    chart.appendChild(line);
+    var dots=centers.map(function(cx,i){
+      var c=el("circle",{cx:cx,cy:yFor(d.b[i]),r:5,"class":"target-dot"});
+      chart.appendChild(c); return c;
+    });
+    labels.forEach(function(l){chart.appendChild(l);});
+    months.forEach(function(m,i){
+      var hit=el("rect",{x:left+slot*i+3,y:top-16,width:slot-6,height:base-top+16,rx:10,"class":"bar-hit",tabindex:"0",role:"button",
+        "aria-label":m+": "+d.legA+" "+d.unit(d.a[i])+", "+d.legB+" "+d.unit(d.b[i])});
+      function show(){
+        tip.innerHTML=m+"<small>"+d.legA+": "+d.unit(d.a[i])+"<br>"+d.legB+": "+d.unit(d.b[i])+"</small>";
+        var wrap=chart.parentNode.getBoundingClientRect(), box=chart.getBoundingClientRect();
+        tip.style.left=((centers[i]/W)*box.width+(box.left-wrap.left))+"px";
+        tip.style.top=((yFor(Math.max(d.a[i],d.b[i]))/226)*box.height+(box.top-wrap.top))+"px";
+        tip.className="chart-tip show";
+        bars.forEach(function(b,j){b.node.style.opacity=(j===i?"1":".45");});
+      }
+      function hide(){tip.className="chart-tip";highlightSelected();}
+      hit.addEventListener("mouseenter",show);
+      hit.addEventListener("mouseleave",hide);
+      hit.addEventListener("focus",show);
+      hit.addEventListener("blur",hide);
+      hit.addEventListener("click",function(){show();selectMonth(i);});
+      chart.appendChild(hit);
+    });
+    var dur=reduceMotion?0:650, start=null, lineLen=0;
+    try{lineLen=line.getTotalLength();}catch(e){}
+    if(lineLen&&dur){line.style.strokeDasharray=lineLen;line.style.strokeDashoffset=lineLen;}
+    function frame(ts){
+      if(!start)start=ts;
+      var p=dur?Math.min(1,(ts-start)/dur):1, e=1-Math.pow(1-p,3);
+      bars.forEach(function(b){var h=b.h*e;b.node.setAttribute("height",h);b.node.setAttribute("y",base-h);});
+      labels.forEach(function(l){l.setAttribute("opacity",p>0.55?String((p-0.55)/0.45):"0");});
+      if(lineLen&&dur)line.style.strokeDashoffset=String(lineLen*(1-e));
+      dots.forEach(function(c){c.setAttribute("r",String(5*e));});
+      if(p<1)animId=requestAnimationFrame(frame);
+    }
+    animId=requestAnimationFrame(frame);
+    updateMonthDetail(); highlightSelected();
+    chart.setAttribute("aria-label",d.title+" chart, "+months[0]+" to "+months[5]+", bars for "+d.legA.toLowerCase()+" with a line for "+d.legB.toLowerCase()+", sample data");
+  }
+  document.getElementById("btnSales").addEventListener("click",function(){render("sales");});
+  document.getElementById("btnInv").addEventListener("click",function(){render("inventory");});
+  render("sales");
+
+  /* highlight the topic button for the section currently in view */
+  var topicLinks={};
+  document.querySelectorAll(".nav-links a[href^='#']").forEach(function(a){
+    topicLinks[a.getAttribute("href").slice(1)]=a;
+    a.addEventListener("click",function(){setActiveTopic(a.getAttribute("href").slice(1));});
+  });
+  function setActiveTopic(id){
+    for(var k in topicLinks){
+      var on=(k===id);
+      topicLinks[k].classList.toggle("active",on);
+      if(on)topicLinks[k].setAttribute("aria-current","true");
+      else topicLinks[k].removeAttribute("aria-current");
+    }
+  }
+  if("IntersectionObserver" in window){
+    var topicObserver=new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting)setActiveTopic(entry.target.id);
+      });
+    },{rootMargin:"-30% 0px -60% 0px"});
+    Object.keys(topicLinks).forEach(function(id){
+      var sec=document.getElementById(id);
+      if(sec)topicObserver.observe(sec);
+    });
+  }
+
+  function copyText(text,btn,label){
+    function done(){btn.textContent="Copied ✓";setTimeout(function(){btn.textContent=label;},2000);}
+    function fallback(){
+      var ta=document.createElement("textarea");ta.value=text;document.body.appendChild(ta);
+      ta.select();try{document.execCommand("copy");done();}catch(e){btn.textContent="Select the text to copy";}
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done,fallback);
+    }else{fallback();}
+  }
+  var copyBtn=document.getElementById("copyEmail");
+  copyBtn.addEventListener("click",function(){copyText("aziz.2001jan@gmail.com",copyBtn,"Copy");});
+  var shareBtn=document.getElementById("copyShare");
+  shareBtn.addEventListener("click",function(){
+    var paras=document.querySelectorAll("#shareText p"), lines=[];
+    for(var i=0;i<paras.length;i++)lines.push(paras[i].textContent.trim());
+    copyText(lines.join("\n\n"),shareBtn,"Copy this summary");
+  });
+
+  /* ---------- dynamic layer ---------- */
+  function highlightSelected(){
+    curBars.forEach(function(b,j){
+      var on=(j===selMonth);
+      b.node.style.opacity=on?"1":".68";
+      if(on){b.node.setAttribute("stroke","#e9a13b");b.node.setAttribute("stroke-width","3");}
+      else{b.node.removeAttribute("stroke");b.node.removeAttribute("stroke-width");}
+    });
+  }
+  function updateMonthDetail(){
+    var box=document.getElementById("monthDetail");
+    if(!box||!curData)return;
+    var a=curData.a[selMonth], b=curData.b[selMonth];
+    var pct=((a-b)/b*100), sign=pct>=0?"+":"";
+    box.innerHTML="<b>"+months[selMonth]+"</b> — "+curData.legA+" "+curData.unit(a)
+      +" vs "+curData.legB+" "+curData.unit(b)
+      +" · <b>"+sign+pct.toFixed(1)+"%</b> vs "+curData.legB.toLowerCase();
+  }
+  function selectMonth(i){
+    selMonth=i;
+    var slider=document.getElementById("monthSlider");
+    if(slider)slider.value=String(i);
+    updateMonthDetail(); highlightSelected();
+  }
+  var monthSlider=document.getElementById("monthSlider");
+  if(monthSlider)monthSlider.addEventListener("input",function(){selectMonth(parseInt(monthSlider.value,10));});
+  var playBtn=document.getElementById("playMonths"), playTimer=null;
+  function stopPlay(){
+    if(playTimer)clearInterval(playTimer);
+    playTimer=null;
+    if(playBtn){playBtn.textContent="▶ Play months";playBtn.setAttribute("aria-pressed","false");}
+  }
+  if(playBtn)playBtn.addEventListener("click",function(){
+    if(playTimer){stopPlay();return;}
+    playBtn.textContent="⏸ Pause";playBtn.setAttribute("aria-pressed","true");
+    selectMonth((selMonth+1)%6);
+    playTimer=setInterval(function(){selectMonth((selMonth+1)%6);},1150);
+  });
+
+  /* theme toggle (this visit only) */
+  var themeBtn=document.getElementById("themeBtn");
+  function effectiveDark(){
+    var t=document.documentElement.getAttribute("data-theme");
+    if(t)return t==="dark";
+    return window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;
+  }
+  function paintThemeBtn(){
+    if(themeBtn)themeBtn.textContent=effectiveDark()?"☀ Light":"☾ Dark";
+  }
+  paintThemeBtn();
+  if(themeBtn)themeBtn.addEventListener("click",function(){
+    document.documentElement.setAttribute("data-theme",effectiveDark()?"light":"dark");
+    paintThemeBtn();
+  });
+
+  /* live IST clock in the availability badge */
+  var liveTime=document.getElementById("liveTime");
+  function tickClock(){
+    if(!liveTime)return;
+    try{
+      liveTime.textContent="· "+new Date().toLocaleTimeString("en-IN",{timeZone:"Asia/Kolkata",hour:"numeric",minute:"2-digit"}).toUpperCase()+" IST";
+    }catch(e){liveTime.textContent="";}
+  }
+  tickClock(); setInterval(tickClock,30000);
+
+  /* rotating headline phrase */
+  var phrases=["dashboards & reports","automated MIS packs","inventory & stock views","SQL-powered insights"];
+  var phraseEl=document.getElementById("rotatePhrase"), phraseIdx=0;
+  if(phraseEl&&!reduceMotion){
+    setInterval(function(){
+      phraseEl.classList.add("swap");
+      setTimeout(function(){
+        phraseIdx=(phraseIdx+1)%phrases.length;
+        phraseEl.textContent=phrases[phraseIdx];
+        phraseEl.classList.remove("swap");
+      },300);
+    },3000);
+  }
+
+  /* animated impact counters */
+  document.querySelectorAll("[data-count]").forEach(function(node){
+    var target=parseInt(node.getAttribute("data-count"),10), suffix=node.getAttribute("data-suffix")||"";
+    if(reduceMotion||!("IntersectionObserver" in window)){node.textContent=target+suffix;return;}
+    node.textContent="0"+suffix;
+    var io=new IntersectionObserver(function(entries){
+      if(!entries[0].isIntersecting)return;
+      io.disconnect();
+      var t0=null;
+      function step(ts){
+        if(!t0)t0=ts;
+        var p=Math.min(1,(ts-t0)/950), e=1-Math.pow(1-p,3);
+        node.textContent=Math.round(target*e)+suffix;
+        if(p<1)requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    },{threshold:.4});
+    io.observe(node);
+  });
+
+  /* seamless tools ticker */
+  var ticker=document.getElementById("tickerTrack");
+  if(ticker){
+    var original=ticker.innerHTML;
+    ticker.innerHTML=original+original;
+    var spans=ticker.querySelectorAll("span");
+    for(var ti=spans.length/2;ti<spans.length;ti++)spans[ti].setAttribute("aria-hidden","true");
+  }
+
+  /* project filters */
+  var filterBtns=document.querySelectorAll(".filter-btn");
+  var projectCards=document.querySelectorAll("#projectGrid .card");
+  var projectCount=document.getElementById("projectCount");
+  filterBtns.forEach(function(btn){
+    btn.addEventListener("click",function(){
+      var f=btn.getAttribute("data-filter"), shown=0;
+      filterBtns.forEach(function(b){b.setAttribute("aria-pressed",b===btn?"true":"false");});
+      projectCards.forEach(function(card){
+        var show=(f==="all"||card.getAttribute("data-cat")===f);
+        card.classList.toggle("hide",!show);
+        card.classList.remove("enter");
+        if(show){shown++;void card.offsetWidth;card.classList.add("enter");}
+      });
+      if(projectCount)projectCount.textContent="Showing "+shown+(shown===1?" project":" projects");
+    });
+  });
+
+  /* selectable skill rows */
+  document.querySelectorAll(".skill-row[data-skill]").forEach(function(row){
+    function toggle(){
+      var was=row.classList.contains("selected");
+      document.querySelectorAll(".skill-row[data-skill]").forEach(function(r){
+        r.classList.remove("selected");
+      });
+      if(!was)row.classList.add("selected");
+    }
+    row.addEventListener("click",toggle);
+  });
+
+  /* first-30-days stepper (auto-advances in view until tapped) */
+  var dayBtns=document.querySelectorAll(".day[data-step]");
+  var stepFill=document.getElementById("stepFill"), stepIdx=0, stepTimer=null, stepTouched=false;
+  function setStep(i){
+    stepIdx=i;
+    dayBtns.forEach(function(b,j){
+      b.classList.toggle("active",j===i);
+      b.setAttribute("aria-pressed",j===i?"true":"false");
+    });
+    if(stepFill)stepFill.style.width=((i+1)/3*100)+"%";
+  }
+  dayBtns.forEach(function(b){
+    b.addEventListener("click",function(){
+      stepTouched=true;
+      if(stepTimer)clearInterval(stepTimer);
+      setStep(parseInt(b.getAttribute("data-step"),10));
+    });
+    b.addEventListener("keydown",function(ev){
+      if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();b.click();}
+    });
+  });
+  if(!reduceMotion&&"IntersectionObserver" in window&&dayBtns.length){
+    var stepIO=new IntersectionObserver(function(entries){
+      if(entries[0].isIntersecting&&!stepTouched&&!stepTimer){
+        stepTimer=setInterval(function(){
+          if(stepTouched){clearInterval(stepTimer);return;}
+          setStep((stepIdx+1)%3);
+        },3400);
+      }
+    },{threshold:.35});
+    stepIO.observe(dayBtns[0]);
+  }
+
+
+  /* ---------- live project visuals ---------- */
+  var VIZ = {
+    sales: { kind:"bars", labels:["Jul","Aug","Sep","Oct","Nov","Dec"], modes:{
+      revenue:{name:"Revenue", vals:[32,38,35,44,47,52], line:[36,38,40,42,45,48], lineName:"Target",
+        fmt:function(v){return "₹"+Math.round(v)+"L";}, metric:"Revenue ₹52L · Dec",
+        insight:"<b>Dec beat target</b> — revenue vs target, the view managers check first. Tap any month."},
+      orders:{name:"Orders", vals:[2.4,2.7,2.6,3.1,3.4,3.8], line:[2.6,2.7,2.8,3.0,3.2,3.4], lineName:"Target",
+        fmt:function(v){return v.toFixed(1)+"k";}, metric:"Orders 3.8k · Dec",
+        insight:"<b>Order volume climbing</b> — same dashboard, one tap to switch the measure. Tap any month."},
+      growth:{name:"Growth", vals:[4,7,5,10,12,14], line:[6,6,7,7,8,8], lineName:"Goal",
+        fmt:function(v){return Math.round(v)+"%";}, metric:"Growth +14% · Dec",
+        insight:"<b>DAX growth measure</b> — month-on-month change vs goal, calculated in the model. Tap any month."}
+    }},
+    inventory: { kind:"bars", labels:["Cat. A","Cat. B","Cat. C","Cat. D","Cat. E"], modes:{
+      stock:{name:"In stock", vals:[82,54,96,38,68], line:[45,45,45,45,45], lineName:"Reorder level",
+        fmt:function(v){return Math.round(v)+"";}, metric:"96 units · Cat. C",
+        insight:"<b>Cat. D is below reorder level</b> — flagged before it becomes a stock-out. Tap any category."},
+      movement:{name:"Movement", vals:[64,88,52,92,47], line:[65,65,65,65,65], lineName:"Average",
+        fmt:function(v){return Math.round(v)+"";}, metric:"Fastest: Cat. D",
+        insight:"<b>Fast vs slow movers</b> — movement by category for the weekly stock review. Tap any category."},
+      ageing:{name:"Ageing risk", vals:[18,42,12,68,29], line:[40,40,40,40,40], lineName:"Watch level",
+        fmt:function(v){return Math.round(v)+"%";}, metric:"Ageing risk: Cat. D",
+        insight:"<b>Ageing stock surfaced early</b> — items sitting too long, by category. Tap any category."}
+    }},
+    mis: { kind:"pipe", modes:{
+      automated:{metric:"One refresh", effort:16, good:true, effortLabel:"Effort per cycle — automated (illustrative)",
+        steps:[["Raw exports","sales + stock files"],["Power Query","clean & merge"],["Pivot + XLOOKUP","structured summary"],["MIS pack","ready to share"]],
+        insight:"<b>Refresh, don't rebuild</b> — Power Query cleans and merges, pivots summarise. Same pack, every cycle."},
+      manual:{metric:"Rebuilt by hand", effort:100, good:false, effortLabel:"Effort per cycle — manual (illustrative)",
+        steps:[["Raw exports","sales + stock files"],["Copy-paste","cell by cell"],["Manual totals","easy to get wrong"],["MIS pack","late, inconsistent"]],
+        insight:"<b>The old way</b> — manual copy-paste every cycle: slow, and one wrong paste breaks the totals."}
+    }},
+    sql: { kind:"flow", modes:{
+      join:{metric:"50,000 records", count:50000, countLabel:"records joined into analysis-ready tables",
+        steps:[["Sales table","orders + revenue"],["Stock table","levels + movement"],["SQL joins + CTEs","window functions"],["Clean table","feeds Power BI"]],
+        insight:"<b>Separate sources, one table</b> — joins, CTEs and window functions build what the dashboards read."},
+      clean:{metric:"Quality-checked", count:50000, countLabel:"records cleaned & validated",
+        steps:[["Raw data","gaps + duplicates"],["Python cleaning","types + formats"],["Quality checks","nulls + outliers"],["Trusted data","ready to report"]],
+        insight:"<b>Dashboards are only as good as the data</b> — cleaning and checks happen before anything is charted."},
+      scrape:{metric:"Fresh data in", count:12480, countLabel:"rows collected per scrape (sample)",
+        steps:[["Web sources","listings + prices"],["Python scraping","scheduled pulls"],["Clean & load","into SQL tables"],["Insights","into the dashboard"]],
+        insight:"<b>Data the team doesn't have to collect</b> — scraping feeds fresh rows straight into reporting."}
+    }}
+  };
+
+  function vizBars(viz, cfg, mode, replay){
+    var stage=viz.querySelector(".viz-stage"), insight=viz.querySelector(".viz-insight"),
+        metric=viz.querySelector(".viz-metric");
+    metric.textContent=mode.metric; insight.innerHTML=mode.insight;
+    var W=400,H=168,base=140,top=26,left=14,right=W-14,n=mode.vals.length;
+    var max=Math.max.apply(null,mode.vals.concat(mode.line))*1.18;
+    var slot=(right-left)/n, barW=Math.min(44,slot*0.58);
+    function yFor(v){return base-(base-top)*v/max;}
+    var centers=cfg.labels.map(function(_,i){return left+slot*i+slot/2;});
+    var html='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+mode.name+' sample chart">'
+      +'<defs><linearGradient id="vizGrad-'+viz.dataset.viz+'" x1="0" y1="0" x2="0" y2="1">'
+      +'<stop offset="0" stop-color="#1ec8b8"/><stop offset="1" stop-color="#06665f"/></linearGradient></defs>';
+    [0.33,0.66,1].forEach(function(f){var y=base-(base-top)*f;
+      html+='<line x1="'+left+'" x2="'+right+'" y1="'+y+'" y2="'+y+'" stroke="var(--line)" stroke-dasharray="3 5"/>';});
+    var pts=centers.map(function(cx,i){return cx+","+yFor(mode.line[i]);}).join(" ");
+    html+='<polyline points="'+pts+'" fill="none" stroke="var(--amber)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/>';
+    cfg.labels.forEach(function(lab,i){
+      var cx=centers[i];
+      html+='<rect class="viz-bar" data-i="'+i+'" x="'+(cx-barW/2)+'" y="'+base+'" width="'+barW+'" height="0" rx="9" fill="url(#vizGrad-'+viz.dataset.viz+')"/>'
+        +'<text class="viz-val" data-i="'+i+'" x="'+cx+'" y="'+(yFor(mode.vals[i])-8)+'" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" font-weight="700" fill="var(--ink)" opacity="0">'+mode.fmt(mode.vals[i])+'</text>'
+        +'<text x="'+cx+'" y="'+(base+20)+'" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" font-weight="700" fill="var(--muted)">'+lab+'</text>'
+        +'<rect class="viz-hit" data-i="'+i+'" x="'+(left+slot*i+2)+'" y="'+(top-14)+'" width="'+(slot-4)+'" height="'+(base-top+14)+'" rx="10" tabindex="0" role="button" aria-label="'+lab+': '+mode.name+' '+mode.fmt(mode.vals[i])+', '+mode.lineName+' '+mode.fmt(mode.line[i])+'"/>';
+    });
+    html+='<text x="'+right+'" y="14" text-anchor="end" font-family="JetBrains Mono,monospace" font-size="10" font-weight="700" fill="var(--amber)">- - '+mode.lineName+'</text></svg>';
+    stage.innerHTML=html;
+    var bars=stage.querySelectorAll(".viz-bar"), vals=stage.querySelectorAll(".viz-val");
+    var from=(replay||!viz._vals||viz._vals.length!==n)?mode.vals.map(function(){return 0;}):viz._vals.slice();
+    var dur=reduceMotion?0:700,t0=null;
+    function frame(ts){
+      if(!t0)t0=ts;
+      var p=dur?Math.min(1,(ts-t0)/dur):1,e=1-Math.pow(1-p,3);
+      bars.forEach(function(b,i){
+        var v=from[i]+(mode.vals[i]-from[i])*e,h=base-yFor(v);
+        b.setAttribute("height",Math.max(0,h));b.setAttribute("y",base-Math.max(0,h));
+      });
+      vals.forEach(function(t){t.setAttribute("opacity",p>0.5?String((p-0.5)*2):"0");});
+      if(p<1)requestAnimationFrame(frame); else viz._vals=mode.vals.slice();
+    }
+    requestAnimationFrame(frame);
+    function select(i){
+      bars.forEach(function(b,j){
+        b.style.opacity=(j===i?"1":".5");
+        if(j===i){b.setAttribute("stroke","#e9a13b");b.setAttribute("stroke-width","3");}
+        else{b.removeAttribute("stroke");b.removeAttribute("stroke-width");}
+      });
+      var pct=((mode.vals[i]-mode.line[i])/mode.line[i]*100),sign=pct>=0?"+":"";
+      insight.innerHTML="<b>"+cfg.labels[i]+"</b> — "+mode.name+" "+mode.fmt(mode.vals[i])
+        +" vs "+mode.lineName.toLowerCase()+" "+mode.fmt(mode.line[i])
+        +" · <b>"+sign+pct.toFixed(1)+"%</b>";
+      metric.textContent=cfg.labels[i]+" · "+mode.fmt(mode.vals[i]);
+    }
+    stage.querySelectorAll(".viz-hit").forEach(function(hit){
+      var i=parseInt(hit.getAttribute("data-i"),10);
+      hit.addEventListener("click",function(){select(i);});
+      hit.addEventListener("mouseenter",function(){select(i);});
+      hit.addEventListener("focus",function(){select(i);});
+      hit.addEventListener("keydown",function(ev){
+        if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();select(i);}
+      });
+    });
+  }
+
+  function vizPipe(viz, cfg, mode, warnLast){
+    var stage=viz.querySelector(".viz-stage"), insight=viz.querySelector(".viz-insight"),
+        metric=viz.querySelector(".viz-metric");
+    metric.textContent=mode.metric; insight.innerHTML=mode.insight;
+    var html='<div class="pipe">';
+    mode.steps.forEach(function(st,i){
+      if(i)html+='<span class="pipe-arrow" aria-hidden="true">→</span>';
+      html+='<div class="pipe-step'+(warnLast&&i>0?" warn":"")+'">'+st[0]+'<small>'+st[1]+'</small></div>';
+    });
+    html+='</div>';
+    if(mode.effort!=null){
+      html+='<div class="effort"><span>'+mode.effortLabel+'</span>'
+        +'<div class="effort-track"><div class="effort-fill'+(mode.good?" good":"")+'"></div></div></div>';
+    }
+    if(mode.count!=null){
+      html+='<div class="flow-count"><span class="flow-num">0</span><small>'+mode.countLabel+'</small></div>';
+    }
+    stage.innerHTML=html;
+    var steps=stage.querySelectorAll(".pipe-step");
+    steps.forEach(function(st,i){
+      if(reduceMotion){st.classList.add("on");return;}
+      setTimeout(function(){st.classList.add("on");},180*i+60);
+    });
+    var fill=stage.querySelector(".effort-fill");
+    if(fill){requestAnimationFrame(function(){requestAnimationFrame(function(){
+      fill.style.width=mode.effort+"%";});});}
+    var num=stage.querySelector(".flow-num");
+    if(num){
+      var dur=reduceMotion?0:900,t0=null;
+      function frame(ts){
+        if(!t0)t0=ts;
+        var p=dur?Math.min(1,(ts-t0)/dur):1,e=1-Math.pow(1-p,3);
+        num.textContent=Math.round(mode.count*e).toLocaleString("en-IN");
+        if(p<1)requestAnimationFrame(frame);
+      }
+      requestAnimationFrame(frame);
+    }
+  }
+
+  document.querySelectorAll(".live-viz").forEach(function(viz){
+    var cfg=VIZ[viz.dataset.viz]; if(!cfg)return;
+    var btns=viz.querySelectorAll(".viz-controls button");
+    var current=btns.length?btns[0].getAttribute("data-mode"):null;
+    function render(replay){
+      var mode=cfg.modes[current]; if(!mode)return;
+      if(cfg.kind==="bars")vizBars(viz,cfg,mode,replay);
+      else vizPipe(viz,cfg,mode,current==="manual");
+    }
+    btns.forEach(function(btn){
+      btn.addEventListener("click",function(){
+        current=btn.getAttribute("data-mode");
+        btns.forEach(function(b){b.setAttribute("aria-pressed",b===btn?"true":"false");});
+        render(true);
+      });
+    });
+    var replayBtn=viz.querySelector(".viz-replay");
+    if(replayBtn)replayBtn.addEventListener("click",function(){render(true);});
+    render(true);
+    if(!reduceMotion&&"IntersectionObserver" in window){
+      var seen=false;
+      var io=new IntersectionObserver(function(entries){
+        if(entries[0].isIntersecting&&!seen){seen=true;render(true);io.disconnect();}
+      },{threshold:.35});
+      io.observe(viz);
+    }
+  });
+
+  /* gentle pointer tilt on project cards (desktop, motion-safe) */
+  if(!reduceMotion&&window.matchMedia&&window.matchMedia("(hover:hover) and (pointer:fine)").matches){
+    document.querySelectorAll("#projectGrid .card").forEach(function(card){
+      card.addEventListener("pointermove",function(ev){
+        var r=card.getBoundingClientRect();
+        var x=(ev.clientX-r.left)/r.width-0.5, y=(ev.clientY-r.top)/r.height-0.5;
+        card.style.transform="translateY(-4px) perspective(900px) rotateY("+(x*3.2)+"deg) rotateX("+(-y*3.2)+"deg)";
+      });
+      card.addEventListener("pointerleave",function(){card.style.transform="";});
+    });
+  }
+
+  /* scroll progress + back to top */
+  var progress=document.getElementById("scrollProgress"), backTop=document.getElementById("backTop");
+  function onScroll(){
+    var max=document.documentElement.scrollHeight-window.innerHeight;
+    var p=max>0?Math.min(1,window.scrollY/max):0;
+    if(progress)progress.style.transform="scaleX("+p+")";
+    if(backTop)backTop.classList.toggle("show",window.scrollY>700);
+  }
+  window.addEventListener("scroll",onScroll,{passive:true});
+  onScroll();
+  if(backTop)backTop.addEventListener("click",function(){
+    window.scrollTo({top:0,behavior:reduceMotion?"auto":"smooth"});
+  });
+
+})();
+</script>
+</body>
+</html>
